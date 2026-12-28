@@ -4,17 +4,6 @@
   </a>
 </p>
 
-# Mini FPV Drift Car
-By Open Build Club, a recognized organization of the Pennsylvania State University.
-
-This first-person view (FPV) drift car has many interesting and amusing features while maintaining a reasonable price tag. 
-
-Mechanically, the car is rear-wheel driven using a custom-made gearbox with straight-cut gears. The steering is controlled at the front using Reverse-Ackermann steering with an aggressive steering angle to enable drifting.
-
-Electronically, The on-board ESP32 CAM received input from a [TODO]
-
-This drift car design is intended as a beginner-friendly project to grow hands-on skills in 3d-printing, electronics, and microcontroller use. Reading documentation is also a skill that will be built throughout this project, as we have included in this repository all of the instructions necessary to manufacture, assemble, and program the car.
-
 # Contribution Guidelines
 
 ## General Guidelines
