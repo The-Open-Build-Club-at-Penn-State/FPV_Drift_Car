@@ -1,4 +1,4 @@
-## ESP-32 Based FPV Drift Car
+## ESP-32 Based Mini FPV Drift Car
 
 **Table of Contents:**
 
