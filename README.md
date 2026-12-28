@@ -146,6 +146,8 @@ starting on the project!***
 
 ## Who even made this? How do I contribute?
 
+Contribution information can be found at [CONTRIBUTING.md](CONTRIBUTING.md)
+
 By Open Build Club, a recognized organization of the Pennsylvania
 State University in collaboration with Ali Hamdan, check out his
 GitHub here: <https://github.com/alihamdanexe>
