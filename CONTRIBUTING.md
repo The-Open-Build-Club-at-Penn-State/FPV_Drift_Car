@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://godotengine.org">
-    <img src="misc/OpenBuildClubDigitalLogo.png" width="400" alt="Open Build Club Logo">
+    <img src="readme_images/OpenBuildClubDigitalLogo.png" width="400" alt="Open Build Club Logo">
   </a>
 </p>
 
@@ -36,7 +36,7 @@ There have been many different organizations that have adhered to and developed 
 
 It is important to bring up the Free Software Movement specifically as it is a very mature and established movement, and as such the related Free Hardware movement inherits many of its tenets from it. However, there are some key differences between Free and Open Source Software and Free and Open Source Hardware. The GNU Project, on the same webpage, also argues why their purview is specific to software:
 
-> Software differs from material objects—such as chairs, sandwiches, and gasoline—in that it can be copied and changed much more easily. These facilities are why software is useful; we believe a program's users should be free to take advantage of them, not solely its developer.
+> Software differs from material objects—such as chairs, sandwiches, and gasoline—in that it can be copied and changed much more easily. These facilities are why software is useful; we believe a program's users should be free to take advantage of them, not solely your developer.
 
 While this view is not necessarily outdated, it is certainly a noble goal to try and make it so. Whether they be called "Hackspaces" or "Makerspaces," there is a growing contingency of people who feel the need to be in control of their products—not the other way around. We don't believe that this movement is contrary to the goals of the Free Software Movement, but rather a complementary expansion of the movement. While the barrier for average people to manufacture their own eyeglasses or computer chips is clearly insurmountable for the foreseeable future, it is clear that giving the general population more alternatives and more control over their material products will increase their freedom.
 
@@ -45,4 +45,3 @@ While this view is not necessarily outdated, it is certainly a noble goal to try
 Open Build Club is a recognized student organization of the Pennsylvania State University.
 
 The Open Build Club is an organization founded in 2026, and is based on the values of the Open Source movement. It is our club's goal to create an environment where undergraduate engineers can not only grow and develop their skills, but also create contributions to the greater engineering community and benefit as many people as possible with their work. We are a multi-disciplinary club with free-forever membership.
-

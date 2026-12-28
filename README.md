@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://godotengine.org">
-    <img src="misc/OpenBuildClubDigitalLogo.png" width="400" alt="Open Build Club Logo">
+    <img src="readme_images/OpenBuildClubDigitalLogo.png" width="400" alt="Open Build Club Logo">
   </a>
 </p>
 
