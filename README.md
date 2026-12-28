@@ -8,7 +8,7 @@
 
 3.  [How was this project made and by who?](#who-even-made-this-how-do-i-contribute)
 
-4.  [This is so cool! How do I contribute to it?](#who-even-made-this-how-do-i-contribute)
+4.  [Who even made this? How do I contribute?](#who-even-made-this-how-do-i-contribute)
 
 **TLDR:** this is a hobby-grade radio-controlled drift car with a camera
 attached so you can see out of it. Typical ones from the market are too
