@@ -129,8 +129,7 @@ Document” file within the Design Documentation file.
 
 ## This is really cool! How do I get started?
 
-1.  Open up the Production Document folder. From there, open the file
-    named “Get Started – List of parts” This contains a list of all
+1.  Open the file named “Get Started – List of parts” This contains a list of all
     hardware, electronics, and equipment that you must need to build
     this project from start to finish. It also has recommended materials
     and print settings for 3D printing
