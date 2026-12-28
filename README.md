@@ -1,5 +1,11 @@
 ## ESP-32 Based Mini FPV Drift Car
 
+<p align="center">
+  <a href="https://godotengine.org">
+    <img src="misc/OpenBuildClubDigitalLogo.png" width="400" alt="Open Build Club Logo">
+  </a>
+</p>
+
 **Table of Contents:**
 
 1.  [What’s this project and why should I care?](#whats-this-project-and-why-should-i-care)
